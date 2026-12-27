@@ -1,7 +1,7 @@
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-[![Open In Colab](https://shields.io)](https://google.com)
-[![Open in Kaggle](https://shields.io)](https://kaggle.com)
+![YOLO](https://img.shields.io/badge/YOLO-%23111F68.svg?style=for-the-badge&logo=yolo&logoColor=white)
+
 
 # Medical Imaging
 AI models applied on medical imaging. Models are built through fine-tuning approach and trained using Kaggle and/or Google Colab GPU. All codes are written using Kaggle and/or Google Colab.
