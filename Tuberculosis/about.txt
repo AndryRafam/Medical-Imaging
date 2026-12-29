@@ -1,0 +1,1 @@
+Detecting tuberculosis disease on X-ray chest imagery. Two architectures used: ResNet-50v2 and ViT (Vision Transformer).
