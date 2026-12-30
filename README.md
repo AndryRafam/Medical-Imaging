@@ -5,8 +5,7 @@
 ![Kaggle](https://img.shields.io/badge/Kaggle-%23035a7d.svg?style=for-the-badge&logo=kaggle&logoColor=white)
 
 <p align="center">
-  <img src = "https://github.com/AndryRafam/medical-imaging/blob/main/Brain%20Tumor/brain_tumor.jpeg" width="300" height="300"-->
-  <h1 align="center">
+  <img src = "https://github.com/AndryRafam/medical-imaging/blob/main/Brain%20Tumor/brain_tumor.jpeg" width="300" height="300">
 </p>
 
 # Medical Imaging
