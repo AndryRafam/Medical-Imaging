@@ -4,13 +4,12 @@
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9A825.svg?style=for-the-badge&logo=googlecolab&logoColor=black)
 ![Kaggle](https://img.shields.io/badge/Kaggle-%23035a7d.svg?style=for-the-badge&logo=kaggle&logoColor=white)
 
-# Medical Imaging
-
 <p align="center">
   <img src = "https://github.com/AndryRafam/medical-imaging/blob/main/Brain%20Tumor/brain_tumor.jpeg" width="300" height="300"-->
   <h1 align="center">
 </p>
-    
+
+# Medical Imaging
 AI models applied on medical imaging. Models are built through fine-tuning approach and trained using Kaggle and/or Google Colab GPU. All codes are written using Kaggle and/or Google Colab.
 
 ## Architectures
