@@ -6,9 +6,10 @@
 
 # Medical Imaging
 <p align="center">
-  <img src = "https://github.com/AndryRafam/medical-imaging/blob/main/Brain%20Tumor/brain_tumor.jpeg" width="640" height="640"-->
+  <img src = "https://github.com/AndryRafam/medical-imaging/blob/main/Brain%20Tumor/brain_tumor.jpeg" width="300" height="300"-->
   <h1 align="center">
 </p>
+    
 AI models applied on medical imaging. Models are built through fine-tuning approach and trained using Kaggle and/or Google Colab GPU. All codes are written using Kaggle and/or Google Colab.
 
 ## Architectures
