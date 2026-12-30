@@ -6,6 +6,7 @@
 
 <p align="center">
   <img src = "https://github.com/AndryRafam/medical-imaging/blob/main/Brain%20Tumor/brain_tumor.jpeg" width="300" height="300">
+  <img src = "https://github.com/AndryRafam/medical-imaging/blob/main/Bone%20Fracture/bone_fracture.jpeg" width="300" height="300">
 </p>
 
 # Medical Imaging
