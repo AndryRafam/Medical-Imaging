@@ -5,6 +5,10 @@
 ![Kaggle](https://img.shields.io/badge/Kaggle-%23035a7d.svg?style=for-the-badge&logo=kaggle&logoColor=white)
 
 # Medical Imaging
+<p align="center">
+  <img src = "https://github.com/AndryRafam/medical-imaging/blob/main/Brain%20Tumor/brain_tumor.jpeg" width="640" height="640"-->
+  <h1 align="center">
+</p>
 AI models applied on medical imaging. Models are built through fine-tuning approach and trained using Kaggle and/or Google Colab GPU. All codes are written using Kaggle and/or Google Colab.
 
 ## Architectures
